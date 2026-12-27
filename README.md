@@ -22,6 +22,14 @@ Site estático já compilado (Astro): a página inicial, com serviços e contato
 
 </div>
 
+
+## Situação em 27/12/2026
+
+- Os dados da página (nome, descrição, imagem) agora são de Estevam Souza. Antes eram do canal Coding in Public, com o Google Analytics dele. O crédito do desenho fica no rodapé.
+- Fonte Anek Latin em `fonts/` (licença OFL). A página inicial não carrega nada de fora.
+- Nove documentos em `/legal`, página `404.html`, `sitemap.xml`, `robots.txt` e cabeçalhos de segurança em `vercel.json`.
+- Os exercícios em `/projects` continuam no ar, fora dos buscadores.
+
 ---
 
 ## 📑 Sumário

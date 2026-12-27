@@ -202,15 +202,4 @@ function toggleOverlay(e) {
     }
   });
   cipOverlayBtn.addEventListener("click", toggleOverlay);
-  document.head.insertAdjacentHTML(
-    "beforeend",
-    `<!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-TW8WDRTN9N"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-TW8WDRTN9N');
-  </script>`
-  );
 })();
